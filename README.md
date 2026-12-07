@@ -1,27 +1,17 @@
-# Artem Zaitsev | Middle+ Fullstack Developer
+# Портфолио веб-разработчика
 
-Expertise in building high-performance web applications and scalable digital ecosystems.
+Портфолио Артёма Зайцева.
 
-## 🚀 Overview
-Middle+ Fullstack Developer with a primary focus on **Nuxt** and **React**. Author of interactive programming courses and educational systems. Dedicated to engineering clean, maintainable, and high-performance code.
+Статическая страница-портфолио с подборкой проектов. В интерфейсе есть адаптивное меню, переключение светлой и тёмной темы с сохранением выбора в браузере и анимация появления блоков при прокрутке.
 
-## 🛠 Tech Stack
-- **Frontend**: Nuxt 3, Vue 3, React, Next.js, TypeScript, Tailwind CSS, SCSS/SASS.
-- **Backend & Mobile**: Node.js, React Native.
-- **Languages**: JavaScript, TypeScript, Python, Java.
-- **Tools**: WebStorm, VS Code, Git, Docker, CI/CD.
+## Технологии
 
-## 📚 Education & Mentoring
-- **Author of Interactive Courses**: Designing and implementing interactive learning environments for various programming languages.
+- HTML;
+- CSS;
+- JavaScript.
 
-## 📁 Key Projects
-- **Nuxt/React Ecosystems**: Scalable architectures for complex web platforms.
-- **Interactive Learning Tools**: Custom-built educational software.
-- **Digital Solutions**: High-performance landing pages and service platforms.
+## Запуск
 
-## 📫 Connect with me
-- **Telegram**: [@zzaitsevartem](https://t.me/zzaitsevartem)
-- **GitHub**: [zzaitsevartem](https://github.com/zzaitsevartem)
+Сборка не требуется: откройте `index.html` в браузере. При локальном запуске скрипты работают в браузере, а выбор темы хранится в `localStorage`.
 
----
-*Open for high-impact collaborations and technical leadership roles.*
+Изображения и стили находятся в `img/` и `css/`, интерактивность — в `js/script.js`.
